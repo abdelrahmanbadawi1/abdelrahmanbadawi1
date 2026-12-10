@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://abdelrahmanbadawi1.github.io"><b>abdelrahmanbadawi1.github.io</b></a> — portfolio, projects and how to reach me
+</p>
+
+<p align="center">
   <sub>Giza, Egypt · <a href="mailto:abdulrahmanabadawi@gmail.com">abdulrahmanabadawi@gmail.com</a> · <a href="https://github.com/abdelrahmanbadawi1">github.com/abdelrahmanbadawi1</a></sub>
 </p>
 
