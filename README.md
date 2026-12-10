@@ -42,3 +42,5 @@ Smaller exercises in Java/Gradle, C and two CodeAlpha builds are on the [reposit
 - Red Hat System Administration I and II
 - NTI — Cloud Solution Architect program
 - Microsoft 365
+
+<sub>Older work also lives at <a href="https://github.com/casg1">github.com/casg1</a>; this account mirrors it, since that one is no longer maintained.</sub>
