@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Abdelrahman Abadawi, computer science graduate focused on IT support, cloud and DevOps" width="100%">
+  <img src="assets/profile-banner-2.png" alt="Abdelrahman A Badawi, computer science graduate focused on IT support, cloud and DevOps" width="100%">
 </p>
 
 <p align="center">
